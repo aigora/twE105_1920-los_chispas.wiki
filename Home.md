@@ -21,7 +21,7 @@ En nuestro grupo cada uno ha sido responsable de realizar uno de los cuatro jueg
 Para comenzar a jugar tan solo debes seguir las instrucciones de la pantalla y escoger un juego para poder continuar acto seguido comenzará tu pequeña aventura.
 
 1)El Ahorcado.
-Para el Ahorcado utilizamos 5 funciones además del main, una función para el número aleatorio, una función juego entorno a la que giran las demás funciones, una función que se encarga del ahorcado en si, una función para dibujar el ahorcado y la ultima para guardar las puntuaciones en fichero llamado `puntuacion_ahorcado.txt`, en dicho fichero se guardará un nombre o apodo y la puntuación que hallas conseguido, que se guardara a menos que se borre en el .txt directamente, de esta forma podrás competir con tus amigos o contigo mismo parra ver quien es más rápido e ir mejorando tus marcas.
+Para el Ahorcado utilizamos 5 funciones además del main, una función para el número aleatorio, una función juego entorno a la que giran las demás funciones, una función que se encarga del ahorcado en si, una función para dibujar el ahorcado y la ultima para guardar las puntuaciones en fichero llamado `puntuacion_ahorcado.txt`, en dicho fichero se guardará un nombre o apodo y la puntuación que hayas conseguido, que se guardara a menos que se borre en el .txt directamente, de esta forma podrás competir con tus amigos o contigo mismo parra ver quien es más rápido e ir mejorando tus marcas.
 ```
 int numaleatorio(int n);//1
 void juego(char adivinapalabra[D], char cadena[D]);//2
@@ -50,7 +50,10 @@ _ _ _   _ _ _ _ _ _ _ _ _ _     Te quedan 7 intentos
 
 2)Batalla
 
-3)Tres en raya
+3)Tres en raya. 
+En concreto, para este juego hemos usado seis funciones. La primera "fun" es usada para "llamar" al resto de funciones.La siguiente,"casillas" es la encargada de mostrar sobre la pantalla "introduce una ficha" y también de avisarnos de si ya hay una ficha puesta donde nosotros habíamos querido ponerla previamente, permitiéndonos volver a poner otra. La función de "rival" es poner fichas de forma aleatoria para simular que jugamos contra otro oponente."Dib" será la que dibuje el tablero en el que jugaremos al 3 en raya.Y finalmente  La función "final" será la que permita al programa saber cuando termina la partida, ya sea porque hemos ganado, perdido o empatado.
+
+En cuanto al juego, tiene las mismas instrucciones y normas que el tradicional 3 en raya, de manera que nos iremos alternando con nuestro oponente virtual para intentar ser el primero que consiga tener sus tres fichas de forma consecutiva en el tablero y así ganar la partida. Siendo as "X" nuestras fichas y las "O" las de nuestro rival.
 
 4)Hundir la flota
 
