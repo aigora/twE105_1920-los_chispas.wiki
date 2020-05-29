@@ -49,6 +49,7 @@ _ _ _   _ _ _ _ _ _ _ _ _ _     Te quedan 7 intentos
 ```
 
 2)Batalla
+
 Este trabajo se basa en la idea de los juegos de Pokemon pero un poco mas simplificada.
 ```
 int multiplicador_tipo(int tipo_rival, int tipo_atq);
