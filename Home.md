@@ -62,6 +62,14 @@ La función acierto sirve para comprobar si impacta el ataque ya que todos los a
 
 3)Tres en raya. 
 En concreto, para este juego hemos usado seis funciones. La primera "fun" es usada para "llamar" al resto de funciones.La siguiente,"casillas" es la encargada de mostrar sobre la pantalla "introduce una ficha" y también de avisarnos de si ya hay una ficha puesta donde nosotros habíamos querido ponerla previamente, permitiéndonos volver a poner otra. La función de "rival" es poner fichas de forma aleatoria para simular que jugamos contra otro oponente."Dib" será la que dibuje el tablero en el que jugaremos al 3 en raya.Y finalmente  La función "final" será la que permita al programa saber cuando termina la partida, ya sea porque hemos ganado, perdido o empatado.
+```
+void fun (char tab[3][3]);
+void Prim (char tab[3][3]);
+void dib (char tab[3][3]);
+void Casillas (char tab[3][3]);
+void rival (char tab[3][3]);
+int final (char tab[3][3]);
+```
 
 En cuanto al juego, tiene las mismas instrucciones y normas que el tradicional 3 en raya, de manera que nos iremos alternando con nuestro oponente virtual para intentar ser el primero que consiga tener sus tres fichas de forma consecutiva en el tablero y así ganar la partida. Siendo as "X" nuestras fichas y las "O" las de nuestro rival.
 
