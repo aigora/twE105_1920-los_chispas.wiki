@@ -49,7 +49,15 @@ _ _ _   _ _ _ _ _ _ _ _ _ _     Te quedan 7 intentos
 ```
 
 2)Batalla
-
+Este trabajo se basa en la idea de los juegos de Pokemon pero un poco mas simplificada.
+```
+int multiplicador_tipo(int tipo_rival, int tipo_atq);
+int acierto(int prob, int valor_aleatorio, int dano);
+int critico(int valor_critico);
+int dano_ataque_rival(int ataque_aleatorio, int prob1, int prob2, int prob3, int prob4, int valor_aleatorio, int ataque1, int ataque2, int ataque3, int ataque4, int valor_critico);
+```
+Como se puede ver se usan 4 funciones una para el combate, la primera función multiplicador_tipo sirve para saber cuanto daño hace según el tipo del rival, hay 3 tipos agua, fuego y planta, el tipo agua hace mas daño al fuego y no hace daño al planta y hace daño normal al agua, lo mismo con los otros dos tipos.
+La función acierto sirve para comprobar si impacta el ataque ya que todos los ataques tienen probabilidad de fallar, los ataques también pueden hacer daño critico, básicamente es una pequeña probabilidad de hacer el doble de daño, la última función sirve para generar un ataque aleatorio que efectuará el enemigo.
 3)Tres en raya. 
 En concreto, para este juego hemos usado seis funciones. La primera "fun" es usada para "llamar" al resto de funciones.La siguiente,"casillas" es la encargada de mostrar sobre la pantalla "introduce una ficha" y también de avisarnos de si ya hay una ficha puesta donde nosotros habíamos querido ponerla previamente, permitiéndonos volver a poner otra. La función de "rival" es poner fichas de forma aleatoria para simular que jugamos contra otro oponente."Dib" será la que dibuje el tablero en el que jugaremos al 3 en raya.Y finalmente  La función "final" será la que permita al programa saber cuando termina la partida, ya sea porque hemos ganado, perdido o empatado.
 
